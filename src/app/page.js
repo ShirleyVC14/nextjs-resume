@@ -1,65 +1,100 @@
-import Image from "next/image";
-
+// src/app/page.js
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+    <main className="max-w-3xl mx-auto px-6 py-10 font-sans bg-zinc-50 dark:bg-black text-gray-800 dark:text-zinc-50">
+
+      {/* HEADER */}
+      <header className="mb-8 border-b border-gray-300 pb-4">
+        <h1 className="text-3xl font-bold mb-1">Shirley Vanoni-Calderon</h1>
+        <p className="text-sm text-gray-500 dark:text-gray-400">
+          Tampa, Florida | shirleyvanoni14@gmail.com | (813) 735-3731
+        </p>
+        <p className="text-sm text-gray-500 dark:text-gray-400">
+          <a href="https://www.linkedin.com/in/shirley-vanoni-b39ba228b" className="text-blue-600 hover:underline">
+            LinkedIn
+          </a> | 
+          <a href="https://github.com/ShirleyVC14" className="ml-1 text-blue-600 hover:underline">
+            GitHub
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+        </p>
+      </header>
+
+      {/* SUMMARY */}
+      <section className="mb-6">
+        <h2 className="text-lg font-bold uppercase tracking-wide mb-2">Summary</h2>
+        <p className="text-gray-700 dark:text-gray-300">
+          Business Analytics & Information Systems student with experience in customer service, data analytics projects, and technical skills in JavaScript, HTML, CSS, and data visualization tools.
+        </p>
+      </section>
+
+      {/* EDUCATION */}
+      <section className="mb-6 border-t border-gray-200 pt-6">
+        <h2 className="text-lg font-bold uppercase tracking-wide mb-2">Education</h2>
+        <p className="text-gray-700 dark:text-gray-300">
+          University of South Florida | Tampa, FL <br />
+          Major: Business Analytics and Information Systems <br />
+          Minor: Risk Management and Insurance <br />
+          May 2027 | GPA: 3.6
+        </p>
+      </section>
+
+      {/* WORK EXPERIENCE */}
+      <section className="mb-6 border-t border-gray-200 pt-6">
+        <h2 className="text-lg font-bold uppercase tracking-wide mb-2">Work Experience</h2>
+        <p className="text-gray-700 dark:text-gray-300 font-semibold">Carrabba’s Italian Grill – Host/To-go/Catering/Server | Tampa, FL</p>
+        <p className="text-gray-700 dark:text-gray-300 italic">September 2022 – Present</p>
+        <ul className="list-disc list-inside mt-2 text-gray-700 dark:text-gray-300">
+          <li>Managed customer interactions, generating over $5,000 in weekly sales revenue.</li>
+          <li>Assisted with order processing, recommendations, and special requests, consistently exceeding customer expectations while handling over 100 customers.</li>
+          <li>Demonstrated effective multitasking and communication skills in a high-pressure, fast-paced environment.</li>
+          <li>Trained over 10 team members and supported cross-training to enhance team flexibility and knowledge sharing.</li>
+        </ul>
+      </section>
+
+      {/* PROJECTS & EXPERIENCE */}
+      <section className="mb-6 border-t border-gray-200 pt-6">
+        <h2 className="text-lg font-bold uppercase tracking-wide mb-2">Relevant Projects & Experience</h2>
+
+        <p className="text-gray-700 dark:text-gray-300 font-semibold">Product Dashboard – Personal Project | Spring 2026</p>
+        <p className="text-gray-700 dark:text-gray-300 italic">JavaScript, HTML, CSS</p>
+        <ul className="list-disc list-inside mt-2 text-gray-700 dark:text-gray-300">
+          <li>Developed a dynamic product dashboard using vanilla JavaScript, HTML, and CSS.</li>
+          <li>Integrated external API data and displayed products with interactive UI components.</li>
+          <li>Implemented asynchronous data fetching using async/await and Promises (.then).</li>
+          <li>Designed responsive layout and hover effects to enhance user experience.</li>
+          <li>Managed project using Git and GitHub. <a href="https://github.com/ShirleyVC14/product-dashboard-vanilla-js" className="text-blue-600 hover:underline">Repo Link</a></li>
+        </ul>
+
+        <p className="mt-4 text-gray-700 dark:text-gray-300 font-semibold">Data Analytics Dashboard Project – University of South Florida | Fall 2025</p>
+        <ul className="list-disc list-inside mt-2 text-gray-700 dark:text-gray-300">
+          <li>Built interactive dashboards using Excel and Tableau to analyze business data.</li>
+          <li>Created KPI metrics including total sales, profit, and profit margins with filters.</li>
+          <li>Identified trends and inconsistencies, presenting actionable insights.</li>
+          <li>Delivered findings through professional presentations.</li>
+        </ul>
+      </section>
+
+      {/* STUDENT INVOLVEMENT */}
+      <section className="mb-6 border-t border-gray-200 pt-6">
+        <h2 className="text-lg font-bold uppercase tracking-wide mb-2">Student Involvement</h2>
+        <ul className="list-disc list-inside text-gray-700 dark:text-gray-300">
+          <li>USF Muma College of Business – Corporate Mentor Program: Participated in career-readiness workshops, mentorship, and networking events supporting first-generation juniors and seniors.</li>
+          <li>USF Gamma Iota Sigma Delta Beta Chapter – Member: Engaged in professional development and industry-related activities focused on risk management and insurance.</li>
+          <li>USF Study Abroad Program – Business in Florence (Summer 2025): Completed faculty-led business courses while gaining exposure to international business practices and cultural insights.</li>
+        </ul>
+      </section>
+
+      {/* TECHNICAL SKILLS */}
+      <section className="mb-6 border-t border-gray-200 pt-6">
+        <h2 className="text-lg font-bold uppercase tracking-wide mb-2">Technical Skills</h2>
+        <ul className="list-disc list-inside text-gray-700 dark:text-gray-300">
+          <li>Programming & Web: JavaScript (Basic), HTML, CSS</li>
+          <li>Software: Microsoft Excel, Tableau, PowerPoint, Word, Visual Studio Code, Git, GitHub</li>
+          <li>Data Skills: Data Collection, Analysis, Dashboard Creation, Reporting, SWOT Analysis</li>
+          <li>Languages: English (Fluent), Spanish (Proficient)</li>
+        </ul>
+      </section>
+
+    </main>
   );
 }
